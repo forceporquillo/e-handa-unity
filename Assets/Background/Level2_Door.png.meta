@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: f5d64decc4b35a4479906fcc3051c49e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3571918853351263293
+    second: DoorGreen_0
+  - first:
+      213: -832383510125105132
+    second: DoorGreen_1
+  - first:
+      213: -855702016387389643
+    second: DoorGreen_2
+  - first:
+      213: 1739499829473523276
+    second: DoorGreen_3
+  - first:
+      213: 2845263381547599043
+    second: DoorGreen_4
+  - first:
+      213: -6463511583828423796
+    second: DoorGreen_5
+  - first:
+      213: 945555842380578398
+    second: DoorGreen_6
+  - first:
+      213: 8457555336572682754
+    second: DoorGreen_7
+  - first:
+      213: 5231771890490107394
+    second: DoorGreen_8
+  - first:
+      213: -7290516825167579443
+    second: DoorGreen_9
+  - first:
+      213: 4699588588015478061
+    second: DoorGreen_10
+  - first:
+      213: 8052004606452213982
+    second: DoorGreen_11
+  - first:
+      213: 2392031770288862769
+    second: DoorGreen_12
+  - first:
+      213: -7459671210345835347
+    second: DoorGreen_13
+  - first:
+      213: 1256161215683101212
+    second: DoorGreen_14
+  - first:
+      213: -3951003705479771314
+    second: DoorGreen_15
+  - first:
+      213: -8393515795323111723
+    second: DoorGreen_16
+  - first:
+      213: -5902919905291089230
+    second: DoorGreen_17
+  - first:
+      213: -1210692542453119069
+    second: DoorGreen_18
+  - first:
+      213: 6955895567948946978
+    second: DoorGreen_19
+  - first:
+      213: 397644211428033256
+    second: DoorGreen_20
+  - first:
+      213: -3195829013233560382
+    second: DoorGreen_21
+  - first:
+      213: -5299381074231924854
+    second: DoorGreen_22
+  - first:
+      213: -9222347760534337685
+    second: DoorGreen_23
+  - first:
+      213: -3692268891281922292
+    second: DoorGreen_24
+  - first:
+      213: 5842242130728426381
+    second: DoorGreen_25
+  - first:
+      213: -7139777934003369130
+    second: DoorGreen_26
+  - first:
+      213: 2295806680024138918
+    second: DoorGreen_27
+  - first:
+      213: 1465935566135607491
+    second: DoorGreen_28
+  - first:
+      213: 6460133020271580092
+    second: DoorGreen_29
+  - first:
+      213: -6902436334547980223
+    second: DoorGreen_30
+  - first:
+      213: 1354493830367690277
+    second: DoorGreen_31
+  - first:
+      213: 5077289663141495726
+    second: DoorGreen_32
+  - first:
+      213: 769276257011553965
+    second: DoorGreen_33
+  - first:
+      213: 7322925186764995647
+    second: DoorGreen_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DoorGreen_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 975
+        height: 1499
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3cc584b541029130800000000000000
+      internalID: 3571918853351263293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_1
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1492
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410b9129b97c274f0800000000000000
+      internalID: -832383510125105132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_2
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1487
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537e4afbc8fef14f0800000000000000
+      internalID: -855702016387389643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_3
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 1441
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c463f9ee0e1f32810800000000000000
+      internalID: 1739499829473523276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_4
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1272
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4429d78f76c7720800000000000000
+      internalID: 2845263381547599043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_5
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 1253
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8bc84ca57efc46a0800000000000000
+      internalID: -6463511583828423796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_6
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 1236
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5eb364670a4f1d00800000000000000
+      internalID: 945555842380578398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_7
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1231
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202cf90c4c54f5570800000000000000
+      internalID: 8457555336572682754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_8
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1016
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2066986b0dcfa9840800000000000000
+      internalID: 5231771890490107394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_9
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 997
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6b0e60391e2da90800000000000000
+      internalID: -7290516825167579443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_10
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 980
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25642bdbea483140800000000000000
+      internalID: 4699588588015478061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_11
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 975
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8a46937877ebf60800000000000000
+      internalID: 8052004606452213982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_12
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 760
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1363487b834323120800000000000000
+      internalID: 2392031770288862769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_13
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 741
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4d026ae8ce97890800000000000000
+      internalID: -7459671210345835347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_14
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 724
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c120a6168f7ce6110800000000000000
+      internalID: 1256161215683101212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_15
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 719
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b40ac20173b29c0800000000000000
+      internalID: -3951003705479771314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_16
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 504
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6b22bdadd348b80800000000000000
+      internalID: -8393515795323111723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_17
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 485
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2baca830f9d941ea0800000000000000
+      internalID: -5902919905291089230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_18
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 468
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a70ed21c81c23fe0800000000000000
+      internalID: -1210692542453119069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_19
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 463
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e9f464a2e488060800000000000000
+      internalID: 6955895567948946978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_20
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 248
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e28821bd47b48500800000000000000
+      internalID: 397644211428033256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_21
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 229
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c49357d17226a3d0800000000000000
+      internalID: -3195829013233560382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_22
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 212
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a876af48df0d476b0800000000000000
+      internalID: -5299381074231924854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_23
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 207
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b674b3ae293a30080800000000000000
+      internalID: -9222347760534337685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_24
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c076aef710d62ccc0800000000000000
+      internalID: -3692268891281922292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_25
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b93eda340d31150800000000000000
+      internalID: 5842242130728426381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_26
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 0
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b8e841cc96aec90800000000000000
+      internalID: -7139777934003369130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_27
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4cec303085cdf10800000000000000
+      internalID: 2295806680024138918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_28
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 0
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0cf1b61ac085410800000000000000
+      internalID: 1465935566135607491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_29
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 0
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb31f0331c007a950800000000000000
+      internalID: 6460133020271580092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_30
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 0
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140b48279be9530a0800000000000000
+      internalID: -6902436334547980223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_31
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e368956f02cc210800000000000000
+      internalID: 1354493830367690277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_32
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 0
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3cf494c08267640800000000000000
+      internalID: 5077289663141495726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_33
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 0
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6d0511ea40daa00800000000000000
+      internalID: 769276257011553965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorGreen_34
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 0
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c73e9a8a140a560800000000000000
+      internalID: 7322925186764995647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DoorGreen_0: 3571918853351263293
+      DoorGreen_1: -832383510125105132
+      DoorGreen_10: 4699588588015478061
+      DoorGreen_11: 8052004606452213982
+      DoorGreen_12: 2392031770288862769
+      DoorGreen_13: -7459671210345835347
+      DoorGreen_14: 1256161215683101212
+      DoorGreen_15: -3951003705479771314
+      DoorGreen_16: -8393515795323111723
+      DoorGreen_17: -5902919905291089230
+      DoorGreen_18: -1210692542453119069
+      DoorGreen_19: 6955895567948946978
+      DoorGreen_2: -855702016387389643
+      DoorGreen_20: 397644211428033256
+      DoorGreen_21: -3195829013233560382
+      DoorGreen_22: -5299381074231924854
+      DoorGreen_23: -9222347760534337685
+      DoorGreen_24: -3692268891281922292
+      DoorGreen_25: 5842242130728426381
+      DoorGreen_26: -7139777934003369130
+      DoorGreen_27: 2295806680024138918
+      DoorGreen_28: 1465935566135607491
+      DoorGreen_29: 6460133020271580092
+      DoorGreen_3: 1739499829473523276
+      DoorGreen_30: -6902436334547980223
+      DoorGreen_31: 1354493830367690277
+      DoorGreen_32: 5077289663141495726
+      DoorGreen_33: 769276257011553965
+      DoorGreen_34: 7322925186764995647
+      DoorGreen_4: 2845263381547599043
+      DoorGreen_5: -6463511583828423796
+      DoorGreen_6: 945555842380578398
+      DoorGreen_7: 8457555336572682754
+      DoorGreen_8: 5231771890490107394
+      DoorGreen_9: -7290516825167579443
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
