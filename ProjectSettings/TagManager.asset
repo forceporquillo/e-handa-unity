@@ -9,6 +9,11 @@ TagManager:
   - Fire
   - FireExtinguisher
   - Smoke
+  - FallingObject
+  - Money
+  - Documents
+  - Boundary
+  - TablePinPoint
   layers:
   - Default
   - TransparentFX

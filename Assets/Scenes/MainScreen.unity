@@ -263,6 +263,7 @@ GameObject:
   - component: {fileID: 370512054}
   - component: {fileID: 370512053}
   - component: {fileID: 370512052}
+  - component: {fileID: 370512057}
   - component: {fileID: 370512051}
   - component: {fileID: 370512056}
   m_Layer: 5
@@ -385,6 +386,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 730ec07d20b787242bf6192f51620032, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneManagerSimple
+--- !u!114 &370512057
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 370512050}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 006fbf8cb83a28f4e811d11add36f1c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResetPlayerPrefs
 --- !u!1 &833742170
 GameObject:
   m_ObjectHideFlags: 0
@@ -854,7 +867,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'E-Ligtas 2D App (Build: Debug Rev. 24 - 11/26/2025 - Kalibo, Aklan)'
+  m_text: 'E-Ligtas 2D App (Build: Debug Rev. 24 - 11/17/2025 - Kalibo, Aklan)'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

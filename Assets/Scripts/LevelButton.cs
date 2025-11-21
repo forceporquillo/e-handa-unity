@@ -30,7 +30,7 @@ public class LevelButton : MonoBehaviour
         // Optional: gray out locked buttons
         // Fade out locked buttons by adjusting alpha
         Color c = levelButton.image.color;
-        c.a = unlocked == 1 ? 1f : 0.6f;  // 50% alpha if locked
+        c.a = unlocked == 1 ? 1f : 0.9f;  // 50% alpha if locked
         levelButton.image.color = c;
 
         // Add click listener only if unlocked

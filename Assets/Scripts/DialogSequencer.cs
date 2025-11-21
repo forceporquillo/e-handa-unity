@@ -9,6 +9,8 @@ public class NPCDialogTrigger : MonoBehaviour
     [Header("Clock Timer")]
     public ClockTimer clockTimer;
 
+    public FloodScaleController floodScaleController;
+
     [Header("UI Elements")]
     public GameObject dialogPanel;
     public GameObject avatar;            // Avatar object inside panel
@@ -178,6 +180,10 @@ public class NPCDialogTrigger : MonoBehaviour
 
         if (joystick != null)
             joystick.EnableJoystick();
+
+
+        if (!isInitial && floodScaleController != null)
+            floodScaleController.StartSlowFlood();
     }
 
     private IEnumerator ShowMessage(string message, bool isLast)
