@@ -190,7 +190,7 @@ Transform:
   m_GameObject: {fileID: 27585909}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.17, y: -2.08, z: -100.000015}
+  m_LocalPosition: {x: -0.07999992, y: -0.3699999, z: -100.000015}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -234,7 +234,7 @@ MonoBehaviour:
     AngularDampingMode: 0
     RotationDamping: {x: 1, y: 1, z: 1}
     QuaternionDamping: 1
-  FollowOffset: {x: 0, y: 4.57, z: -10}
+  FollowOffset: {x: 7.09, y: 6.28, z: -10}
 --- !u!1 &33514160 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2719463047594741421, guid: 577de406601a0e544aea4491cd83aa7b, type: 3}
@@ -1589,7 +1589,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.17, y: -2.08, z: -100.000015}
+  m_LocalPosition: {x: -0.07999992, y: -0.3699999, z: -100.000015}
   m_LocalScale: {x: 1, y: 1, z: 0}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -2029,7 +2029,7 @@ AudioSource:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 737109018}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
@@ -3382,7 +3382,7 @@ Transform:
   m_GameObject: {fileID: 1650437371}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1108.53, y: -537.32, z: 0}
+  m_LocalPosition: {x: -1108.84, y: -537.32, z: 0}
   m_LocalScale: {x: 0.8336176, y: 0.836942, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3547,7 +3547,7 @@ Transform:
   m_GameObject: {fileID: 1705590985}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1169.7198, y: -536.6051, z: 0}
+  m_LocalPosition: {x: -1169.84, y: -537.16, z: 0}
   m_LocalScale: {x: 0.8336176, y: 0.8369421, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []

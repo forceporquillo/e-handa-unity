@@ -23,6 +23,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level4.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Settings.unity
+    guid: cd9575affc3cec243855650ce6380f30
+  - enabled: 1
+    path: Assets/Scenes/ProfileSettings.unity
+    guid: 47b09de453c479741857161ab98c0bdb
+  - enabled: 1
+    path: Assets/Scenes/Volume.unity
+    guid: c0c81f65a42a85643b99f85b53b30536
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
